@@ -11,7 +11,7 @@ const EXPORT_DIR = '.web-export';
 const check = process.argv.includes('--check');
 
 rmSync(EXPORT_DIR, { recursive: true, force: true });
-execSync(`npx expo export --platform web --output-dir ${EXPORT_DIR}`, { stdio: ['ignore', 'ignore', 'inherit'], env: { ...process.env, CI: '1' } });
+execSync(`npx expo export --platform web --output-dir ${EXPORT_DIR} --clear`, { stdio: ['ignore', 'ignore', 'inherit'], env: { ...process.env, CI: '1' } });
 
 const jsDir = join(EXPORT_DIR, '_expo/static/js/web');
 const bundles = readdirSync(jsDir).filter((f) => f.endsWith('.js'));
