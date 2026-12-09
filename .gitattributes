@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+dist/*.html linguist-generated=true
+docs/licences/** linguist-documentation=true

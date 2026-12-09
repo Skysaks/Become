@@ -1,0 +1,1645 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "id": "physical.walk",
+      "version": 1,
+      "dimension": "physical",
+      "title": {
+        "en": "Take a walk",
+        "fr": "Faire une marche"
+      },
+      "criterion": {
+        "en": "Walk at a comfortable pace for 10 minutes.",
+        "fr": "Marcher 10 minutes à une allure confortable."
+      },
+      "minutes": 10,
+      "effort": "standard",
+      "tags": [
+        "foundation",
+        "physical"
+      ],
+      "evidence_kind": "self_reported",
+      "alternative": {
+        "minutes": 2,
+        "criterion": {
+          "en": "Walk comfortably for 2 minutes.",
+          "fr": "Marcher tranquillement 2 minutes."
+        },
+        "effort": "micro"
+      },
+      "max_per_7_days": 7,
+      "recurring": true,
+      "safety_note": {
+        "en": "Adapt or skip if unsuitable. No pressure to complete.",
+        "fr": "Adapter ou ignorer si inadapté. Aucune obligation de terminer."
+      }
+    },
+    {
+      "id": "physical.mobility",
+      "version": 1,
+      "dimension": "physical",
+      "title": {
+        "en": "Move gently",
+        "fr": "Bouger en douceur"
+      },
+      "criterion": {
+        "en": "Do 5 minutes of comfortable mobility within your abilities.",
+        "fr": "Faire 5 minutes de mobilité adaptée à vos capacités."
+      },
+      "minutes": 5,
+      "effort": "micro",
+      "tags": [
+        "foundation",
+        "physical"
+      ],
+      "evidence_kind": "self_reported",
+      "alternative": {
+        "minutes": 1,
+        "criterion": {
+          "en": "Do one comfortable movement.",
+          "fr": "Faire un mouvement confortable."
+        },
+        "effort": "micro"
+      },
+      "max_per_7_days": 7,
+      "recurring": true,
+      "safety_note": {
+        "en": "Adapt or skip if unsuitable. No pressure to complete.",
+        "fr": "Adapter ou ignorer si inadapté. Aucune obligation de terminer."
+      }
+    },
+    {
+      "id": "physical.activity",
+      "version": 1,
+      "dimension": "physical",
+      "title": {
+        "en": "Choose a movement session",
+        "fr": "Choisir une séance de mouvement"
+      },
+      "criterion": {
+        "en": "Complete 20 minutes of a self-selected, appropriate activity.",
+        "fr": "Faire 20 minutes d’une activité adaptée que vous choisissez."
+      },
+      "minutes": 20,
+      "effort": "standard",
+      "tags": [
+        "build",
+        "physical"
+      ],
+      "evidence_kind": "self_reported",
+      "alternative": {
+        "minutes": 5,
+        "criterion": {
+          "en": "Do 5 minutes of the selected activity.",
+          "fr": "Faire 5 minutes de l’activité choisie."
+        },
+        "effort": "micro"
+      },
+      "max_per_7_days": 3,
+      "recurring": false,
+      "safety_note": {
+        "en": "Adapt or skip if unsuitable. No pressure to complete.",
+        "fr": "Adapter ou ignorer si inadapté. Aucune obligation de terminer."
+      }
+    },
+    {
+      "id": "physical.recovery",
+      "version": 1,
+      "dimension": "physical",
+      "title": {
+        "en": "Plan recovery",
+        "fr": "Prévoir la récupération"
+      },
+      "criterion": {
+        "en": "Set aside 5 minutes for rest and plan tomorrow’s activity.",
+        "fr": "Prendre 5 minutes de repos et préparer l’activité de demain."
+      },
+      "minutes": 5,
+      "effort": "micro",
+      "tags": [
+        "build",
+        "physical"
+      ],
+      "evidence_kind": "self_reported",
+      "alternative": {
+        "minutes": 1,
+        "criterion": {
+          "en": "Choose a rest period.",
+          "fr": "Choisir un moment de repos."
+        },
+        "effort": "micro"
+      },
+      "max_per_7_days": 3,
+      "recurring": false,
+      "safety_note": {
+        "en": "Adapt or skip if unsuitable. No pressure to complete.",
+        "fr": "Adapter ou ignorer si inadapté. Aucune obligation de terminer."
+      }
+    },
+    {
+      "id": "physical.practice",
+      "version": 1,
+      "dimension": "physical",
+      "title": {
+        "en": "Practice a familiar movement",
+        "fr": "Pratiquer un mouvement connu"
+      },
+      "criterion": {
+        "en": "Practice an activity you already know at a comfortable intensity for 15 minutes.",
+        "fr": "Pratiquer 15 minutes une activité connue à intensité confortable."
+      },
+      "minutes": 15,
+      "effort": "standard",
+      "tags": [
+        "apply",
+        "physical"
+      ],
+      "evidence_kind": "self_reported",
+      "alternative": {
+        "minutes": 3,
+        "criterion": {
+          "en": "Practice for 3 minutes.",
+          "fr": "Pratiquer 3 minutes."
+        },
+        "effort": "micro"
+      },
+      "max_per_7_days": 3,
+      "recurring": false,
+      "safety_note": {
+        "en": "Adapt or skip if unsuitable. No pressure to complete.",
+        "fr": "Adapter ou ignorer si inadapté. Aucune obligation de terminer."
+      }
+    },
+    {
+      "id": "physical.milestone",
+      "version": 1,
+      "dimension": "physical",
+      "title": {
+        "en": "Complete your movement milestone",
+        "fr": "Réaliser votre étape sportive"
+      },
+      "criterion": {
+        "en": "Complete a previously chosen, ability-appropriate activity milestone, or replace it with a safe alternative.",
+        "fr": "Réaliser une étape d’activité adaptée choisie auparavant, ou la remplacer par une alternative sûre."
+      },
+      "minutes": 30,
+      "effort": "milestone",
+      "tags": [
+        "apply",
+        "physical",
+        "milestone"
+      ],
+      "evidence_kind": "self_reported",
+      "alternative": {
+        "minutes": 5,
+        "criterion": {
+          "en": "Complete a smaller chosen milestone.",
+          "fr": "Réaliser une étape plus modeste."
+        },
+        "effort": "micro"
+      },
+      "max_per_7_days": 1,
+      "recurring": false,
+      "safety_note": {
+        "en": "Adapt or skip if unsuitable. No pressure to complete.",
+        "fr": "Adapter ou ignorer si inadapté. Aucune obligation de terminer."
+      }
+    },
+    {
+      "id": "cognitive.read",
+      "version": 1,
+      "dimension": "cognitive",
+      "title": {
+        "en": "Read with intention",
+        "fr": "Lire avec intention"
+      },
+      "criterion": {
+        "en": "Read for 10 minutes and record one idea.",
+        "fr": "Lire 10 minutes et noter une idée."
+      },
+      "minutes": 10,
+      "effort": "standard",
+      "tags": [
+        "foundation",
+        "cognitive"
+      ],
+      "evidence_kind": "self_reported",
+      "alternative": {
+        "minutes": 2,
+        "criterion": {
+          "en": "Read one page.",
+          "fr": "Lire une page."
+        },
+        "effort": "micro"
+      },
+      "max_per_7_days": 7,
+      "recurring": true,
+      "safety_note": {
+        "en": "Adapt or skip if unsuitable. No pressure to complete.",
+        "fr": "Adapter ou ignorer si inadapté. Aucune obligation de terminer."
+      }
+    },
+    {
+      "id": "cognitive.recall",
+      "version": 1,
+      "dimension": "cognitive",
+      "title": {
+        "en": "Recall what you learned",
+        "fr": "Rappeler vos acquis"
+      },
+      "criterion": {
+        "en": "Without looking, write three ideas from a recent learning session.",
+        "fr": "Sans regarder, écrire trois idées d’une séance récente."
+      },
+      "minutes": 5,
+      "effort": "micro",
+      "tags": [
+        "foundation",
+        "cognitive"
+      ],
+      "evidence_kind": "self_reported",
+      "alternative": {
+        "minutes": 1,
+        "criterion": {
+          "en": "Recall one idea.",
+          "fr": "Rappeler une idée."
+        },
+        "effort": "micro"
+      },
+      "max_per_7_days": 7,
+      "recurring": true,
+      "safety_note": {
+        "en": "Adapt or skip if unsuitable. No pressure to complete.",
+        "fr": "Adapter ou ignorer si inadapté. Aucune obligation de terminer."
+      }
+    },
+    {
+      "id": "cognitive.verify",
+      "version": 1,
+      "dimension": "cognitive",
+      "title": {
+        "en": "Check a claim",
+        "fr": "Vérifier une affirmation"
+      },
+      "criterion": {
+        "en": "Compare a claim with two relevant sources and note uncertainty.",
+        "fr": "Comparer une affirmation à deux sources pertinentes et noter les incertitudes."
+      },
+      "minutes": 15,
+      "effort": "standard",
+      "tags": [
+        "build",
+        "cognitive"
+      ],
+      "evidence_kind": "self_reported",
+      "alternative": {
+        "minutes": 3,
+        "criterion": {
+          "en": "Identify one source to check.",
+          "fr": "Identifier une source à vérifier."
+        },
+        "effort": "micro"
+      },
+      "max_per_7_days": 3,
+      "recurring": false,
+      "safety_note": {
+        "en": "Adapt or skip if unsuitable. No pressure to complete.",
+        "fr": "Adapter ou ignorer si inadapté. Aucune obligation de terminer."
+      }
+    },
+    {
+      "id": "cognitive.explain",
+      "version": 1,
+      "dimension": "cognitive",
+      "title": {
+        "en": "Explain a concept",
+        "fr": "Expliquer un concept"
+      },
+      "criterion": {
+        "en": "Explain a topic in your own words and identify one gap.",
+        "fr": "Expliquer un sujet avec vos mots et repérer une lacune."
+      },
+      "minutes": 15,
+      "effort": "standard",
+      "tags": [
+        "build",
+        "cognitive"
+      ],
+      "evidence_kind": "self_reported",
+      "alternative": {
+        "minutes": 3,
+        "criterion": {
+          "en": "Write one plain-language sentence.",
+          "fr": "Écrire une phrase simple."
+        },
+        "effort": "micro"
+      },
+      "max_per_7_days": 3,
+      "recurring": false,
+      "safety_note": {
+        "en": "Adapt or skip if unsuitable. No pressure to complete.",
+        "fr": "Adapter ou ignorer si inadapté. Aucune obligation de terminer."
+      }
+    },
+    {
+      "id": "cognitive.practice",
+      "version": 1,
+      "dimension": "cognitive",
+      "title": {
+        "en": "Practice a chosen skill",
+        "fr": "Pratiquer une compétence choisie"
+      },
+      "criterion": {
+        "en": "Spend 20 minutes on deliberate practice and note one correction.",
+        "fr": "Pratiquer 20 minutes et noter une correction."
+      },
+      "minutes": 20,
+      "effort": "stretch",
+      "tags": [
+        "apply",
+        "cognitive"
+      ],
+      "evidence_kind": "self_reported",
+      "alternative": {
+        "minutes": 5,
+        "criterion": {
+          "en": "Practice for 5 minutes.",
+          "fr": "Pratiquer 5 minutes."
+        },
+        "effort": "micro"
+      },
+      "max_per_7_days": 3,
+      "recurring": false,
+      "safety_note": {
+        "en": "Adapt or skip if unsuitable. No pressure to complete.",
+        "fr": "Adapter ou ignorer si inadapté. Aucune obligation de terminer."
+      }
+    },
+    {
+      "id": "cognitive.milestone",
+      "version": 1,
+      "dimension": "cognitive",
+      "title": {
+        "en": "Demonstrate a skill",
+        "fr": "Démontrer une compétence"
+      },
+      "criterion": {
+        "en": "Produce a small artifact or complete a chosen skill exercise and record what you can demonstrate.",
+        "fr": "Produire un petit livrable ou réaliser un exercice choisi et noter les acquis démontrés."
+      },
+      "minutes": 30,
+      "effort": "milestone",
+      "tags": [
+        "apply",
+        "cognitive",
+        "milestone"
+      ],
+      "evidence_kind": "self_reported",
+      "alternative": {
+        "minutes": 5,
+        "criterion": {
+          "en": "Complete one exercise.",
+          "fr": "Réaliser un exercice."
+        },
+        "effort": "micro"
+      },
+      "max_per_7_days": 1,
+      "recurring": false,
+      "safety_note": {
+        "en": "Adapt or skip if unsuitable. No pressure to complete.",
+        "fr": "Adapter ou ignorer si inadapté. Aucune obligation de terminer."
+      }
+    },
+    {
+      "id": "discipline.priority",
+      "version": 1,
+      "dimension": "discipline",
+      "title": {
+        "en": "Choose the next action",
+        "fr": "Choisir la prochaine action"
+      },
+      "criterion": {
+        "en": "Write one important action and its first step.",
+        "fr": "Écrire une action importante et sa première étape."
+      },
+      "minutes": 5,
+      "effort": "micro",
+      "tags": [
+        "foundation",
+        "discipline"
+      ],
+      "evidence_kind": "self_reported",
+      "alternative": {
+        "minutes": 1,
+        "criterion": {
+          "en": "Name one next action.",
+          "fr": "Nommer une prochaine action."
+        },
+        "effort": "micro"
+      },
+      "max_per_7_days": 7,
+      "recurring": true,
+      "safety_note": {
+        "en": "Adapt or skip if unsuitable. No pressure to complete.",
+        "fr": "Adapter ou ignorer si inadapté. Aucune obligation de terminer."
+      }
+    },
+    {
+      "id": "discipline.focus",
+      "version": 1,
+      "dimension": "discipline",
+      "title": {
+        "en": "Work without interruptions",
+        "fr": "Travailler sans interruption"
+      },
+      "criterion": {
+        "en": "Complete 20 minutes on one chosen task with notifications muted if possible.",
+        "fr": "Travailler 20 minutes sur une tâche, notifications coupées si possible."
+      },
+      "minutes": 20,
+      "effort": "standard",
+      "tags": [
+        "foundation",
+        "discipline"
+      ],
+      "evidence_kind": "self_reported",
+      "alternative": {
+        "minutes": 5,
+        "criterion": {
+          "en": "Focus for 5 minutes.",
+          "fr": "Se concentrer 5 minutes."
+        },
+        "effort": "micro"
+      },
+      "max_per_7_days": 7,
+      "recurring": true,
+      "safety_note": {
+        "en": "Adapt or skip if unsuitable. No pressure to complete.",
+        "fr": "Adapter ou ignorer si inadapté. Aucune obligation de terminer."
+      }
+    },
+    {
+      "id": "discipline.environment",
+      "version": 1,
+      "dimension": "discipline",
+      "title": {
+        "en": "Remove one distraction",
+        "fr": "Écarter une distraction"
+      },
+      "criterion": {
+        "en": "Prepare a workspace and remove one avoidable distraction.",
+        "fr": "Préparer un espace et écarter une distraction évitable."
+      },
+      "minutes": 5,
+      "effort": "micro",
+      "tags": [
+        "build",
+        "discipline"
+      ],
+      "evidence_kind": "self_reported",
+      "alternative": {
+        "minutes": 1,
+        "criterion": {
+          "en": "Move one distracting object.",
+          "fr": "Déplacer un objet distrayant."
+        },
+        "effort": "micro"
+      },
+      "max_per_7_days": 3,
+      "recurring": false,
+      "safety_note": {
+        "en": "Adapt or skip if unsuitable. No pressure to complete.",
+        "fr": "Adapter ou ignorer si inadapté. Aucune obligation de terminer."
+      }
+    },
+    {
+      "id": "discipline.plan",
+      "version": 1,
+      "dimension": "discipline",
+      "title": {
+        "en": "Plan tomorrow",
+        "fr": "Préparer demain"
+      },
+      "criterion": {
+        "en": "Choose tomorrow’s top priority and a realistic time slot.",
+        "fr": "Choisir la priorité de demain et un créneau réaliste."
+      },
+      "minutes": 10,
+      "effort": "standard",
+      "tags": [
+        "build",
+        "discipline"
+      ],
+      "evidence_kind": "self_reported",
+      "alternative": {
+        "minutes": 2,
+        "criterion": {
+          "en": "Write tomorrow’s priority.",
+          "fr": "Écrire la priorité de demain."
+        },
+        "effort": "micro"
+      },
+      "max_per_7_days": 3,
+      "recurring": false,
+      "safety_note": {
+        "en": "Adapt or skip if unsuitable. No pressure to complete.",
+        "fr": "Adapter ou ignorer si inadapté. Aucune obligation de terminer."
+      }
+    },
+    {
+      "id": "discipline.finish",
+      "version": 1,
+      "dimension": "discipline",
+      "title": {
+        "en": "Finish one useful task",
+        "fr": "Terminer une tâche utile"
+      },
+      "criterion": {
+        "en": "Spend up to 25 minutes finishing a chosen task or defined subtask.",
+        "fr": "Consacrer jusqu’à 25 minutes à terminer une tâche ou une sous-tâche."
+      },
+      "minutes": 25,
+      "effort": "stretch",
+      "tags": [
+        "apply",
+        "discipline"
+      ],
+      "evidence_kind": "self_reported",
+      "alternative": {
+        "minutes": 5,
+        "criterion": {
+          "en": "Finish a tiny subtask.",
+          "fr": "Terminer une petite sous-tâche."
+        },
+        "effort": "micro"
+      },
+      "max_per_7_days": 3,
+      "recurring": false,
+      "safety_note": {
+        "en": "Adapt or skip if unsuitable. No pressure to complete.",
+        "fr": "Adapter ou ignorer si inadapté. Aucune obligation de terminer."
+      }
+    },
+    {
+      "id": "discipline.milestone",
+      "version": 1,
+      "dimension": "discipline",
+      "title": {
+        "en": "Deliver a planned result",
+        "fr": "Livrer un résultat prévu"
+      },
+      "criterion": {
+        "en": "Deliver the small result you planned and record the completion criterion.",
+        "fr": "Livrer le petit résultat prévu et noter le critère de réussite."
+      },
+      "minutes": 30,
+      "effort": "milestone",
+      "tags": [
+        "apply",
+        "discipline",
+        "milestone"
+      ],
+      "evidence_kind": "self_reported",
+      "alternative": {
+        "minutes": 5,
+        "criterion": {
+          "en": "Deliver one defined part.",
+          "fr": "Livrer une partie définie."
+        },
+        "effort": "micro"
+      },
+      "max_per_7_days": 1,
+      "recurring": false,
+      "safety_note": {
+        "en": "Adapt or skip if unsuitable. No pressure to complete.",
+        "fr": "Adapter ou ignorer si inadapté. Aucune obligation de terminer."
+      }
+    },
+    {
+      "id": "social.message",
+      "version": 1,
+      "dimension": "social",
+      "title": {
+        "en": "Reconnect with someone",
+        "fr": "Reprendre contact"
+      },
+      "criterion": {
+        "en": "Send a thoughtful, low-pressure message to someone you know.",
+        "fr": "Envoyer un message attentionné et sans pression à une connaissance."
+      },
+      "minutes": 5,
+      "effort": "micro",
+      "tags": [
+        "foundation",
+        "social"
+      ],
+      "evidence_kind": "self_reported",
+      "alternative": {
+        "minutes": 1,
+        "criterion": {
+          "en": "Draft a message.",
+          "fr": "Rédiger un message."
+        },
+        "effort": "micro"
+      },
+      "max_per_7_days": 7,
+      "recurring": true,
+      "safety_note": {
+        "en": "Adapt or skip if unsuitable. No pressure to complete.",
+        "fr": "Adapter ou ignorer si inadapté. Aucune obligation de terminer."
+      }
+    },
+    {
+      "id": "social.listen",
+      "version": 1,
+      "dimension": "social",
+      "title": {
+        "en": "Practice active listening",
+        "fr": "Pratiquer l’écoute active"
+      },
+      "criterion": {
+        "en": "In a willing conversation, listen and ask one relevant open question.",
+        "fr": "Dans une conversation consentie, écouter et poser une question ouverte pertinente."
+      },
+      "minutes": 10,
+      "effort": "standard",
+      "tags": [
+        "foundation",
+        "social"
+      ],
+      "evidence_kind": "self_reported",
+      "alternative": {
+        "minutes": 2,
+        "criterion": {
+          "en": "Prepare one open question.",
+          "fr": "Préparer une question ouverte."
+        },
+        "effort": "micro"
+      },
+      "max_per_7_days": 7,
+      "recurring": true,
+      "safety_note": {
+        "en": "Adapt or skip if unsuitable. No pressure to complete.",
+        "fr": "Adapter ou ignorer si inadapté. Aucune obligation de terminer."
+      }
+    },
+    {
+      "id": "social.thanks",
+      "version": 1,
+      "dimension": "social",
+      "title": {
+        "en": "Express appreciation",
+        "fr": "Exprimer de la reconnaissance"
+      },
+      "criterion": {
+        "en": "Write a sincere thank-you to someone, privately if preferred.",
+        "fr": "Écrire un remerciement sincère, en privé si souhaité."
+      },
+      "minutes": 5,
+      "effort": "micro",
+      "tags": [
+        "build",
+        "social"
+      ],
+      "evidence_kind": "self_reported",
+      "alternative": {
+        "minutes": 1,
+        "criterion": {
+          "en": "Write one sentence of appreciation.",
+          "fr": "Écrire une phrase de reconnaissance."
+        },
+        "effort": "micro"
+      },
+      "max_per_7_days": 3,
+      "recurring": false,
+      "safety_note": {
+        "en": "Adapt or skip if unsuitable. No pressure to complete.",
+        "fr": "Adapter ou ignorer si inadapté. Aucune obligation de terminer."
+      }
+    },
+    {
+      "id": "social.conversation",
+      "version": 1,
+      "dimension": "social",
+      "title": {
+        "en": "Make time for a conversation",
+        "fr": "Prévoir une conversation"
+      },
+      "criterion": {
+        "en": "Have a mutually welcome conversation or arrange a suitable time.",
+        "fr": "Avoir une conversation bienvenue pour les deux personnes ou convenir d’un créneau."
+      },
+      "minutes": 15,
+      "effort": "standard",
+      "tags": [
+        "build",
+        "social"
+      ],
+      "evidence_kind": "self_reported",
+      "alternative": {
+        "minutes": 3,
+        "criterion": {
+          "en": "Suggest a time to talk.",
+          "fr": "Proposer un créneau."
+        },
+        "effort": "micro"
+      },
+      "max_per_7_days": 3,
+      "recurring": false,
+      "safety_note": {
+        "en": "Adapt or skip if unsuitable. No pressure to complete.",
+        "fr": "Adapter ou ignorer si inadapté. Aucune obligation de terminer."
+      }
+    },
+    {
+      "id": "social.event",
+      "version": 1,
+      "dimension": "social",
+      "title": {
+        "en": "Explore a social opportunity",
+        "fr": "Explorer une occasion sociale"
+      },
+      "criterion": {
+        "en": "Identify a suitable event or community and take one voluntary step toward joining.",
+        "fr": "Identifier un événement ou une communauté adaptée et faire une démarche volontaire."
+      },
+      "minutes": 20,
+      "effort": "stretch",
+      "tags": [
+        "apply",
+        "social"
+      ],
+      "evidence_kind": "self_reported",
+      "alternative": {
+        "minutes": 5,
+        "criterion": {
+          "en": "Find one suitable option.",
+          "fr": "Trouver une option adaptée."
+        },
+        "effort": "micro"
+      },
+      "max_per_7_days": 3,
+      "recurring": false,
+      "safety_note": {
+        "en": "Adapt or skip if unsuitable. No pressure to complete.",
+        "fr": "Adapter ou ignorer si inadapté. Aucune obligation de terminer."
+      }
+    },
+    {
+      "id": "social.milestone",
+      "version": 1,
+      "dimension": "social",
+      "title": {
+        "en": "Complete a connection goal",
+        "fr": "Réaliser un objectif relationnel"
+      },
+      "criterion": {
+        "en": "Complete a chosen, mutually respectful social goal; record only your own action.",
+        "fr": "Réaliser un objectif relationnel respectueux choisi et noter uniquement votre action."
+      },
+      "minutes": 30,
+      "effort": "milestone",
+      "tags": [
+        "apply",
+        "social",
+        "milestone"
+      ],
+      "evidence_kind": "self_reported",
+      "alternative": {
+        "minutes": 5,
+        "criterion": {
+          "en": "Take one small step toward it.",
+          "fr": "Faire un petit pas vers cet objectif."
+        },
+        "effort": "micro"
+      },
+      "max_per_7_days": 1,
+      "recurring": false,
+      "safety_note": {
+        "en": "Adapt or skip if unsuitable. No pressure to complete.",
+        "fr": "Adapter ou ignorer si inadapté. Aucune obligation de terminer."
+      }
+    },
+    {
+      "id": "career.next",
+      "version": 1,
+      "dimension": "career",
+      "title": {
+        "en": "Identify a valuable task",
+        "fr": "Identifier une tâche utile"
+      },
+      "criterion": {
+        "en": "Choose one task linked to a professional or project outcome.",
+        "fr": "Choisir une tâche liée à un résultat professionnel ou de projet."
+      },
+      "minutes": 5,
+      "effort": "micro",
+      "tags": [
+        "foundation",
+        "career"
+      ],
+      "evidence_kind": "self_reported",
+      "alternative": {
+        "minutes": 1,
+        "criterion": {
+          "en": "Name one task.",
+          "fr": "Nommer une tâche."
+        },
+        "effort": "micro"
+      },
+      "max_per_7_days": 7,
+      "recurring": true,
+      "safety_note": {
+        "en": "Adapt or skip if unsuitable. No pressure to complete.",
+        "fr": "Adapter ou ignorer si inadapté. Aucune obligation de terminer."
+      }
+    },
+    {
+      "id": "career.portfolio",
+      "version": 1,
+      "dimension": "career",
+      "title": {
+        "en": "Improve one work sample",
+        "fr": "Améliorer un exemple de travail"
+      },
+      "criterion": {
+        "en": "Improve a small piece of your portfolio, CV or project without exposing confidential data.",
+        "fr": "Améliorer une partie de votre portfolio, CV ou projet sans données confidentielles."
+      },
+      "minutes": 15,
+      "effort": "standard",
+      "tags": [
+        "foundation",
+        "career"
+      ],
+      "evidence_kind": "self_reported",
+      "alternative": {
+        "minutes": 3,
+        "criterion": {
+          "en": "Improve one sentence.",
+          "fr": "Améliorer une phrase."
+        },
+        "effort": "micro"
+      },
+      "max_per_7_days": 7,
+      "recurring": true,
+      "safety_note": {
+        "en": "Adapt or skip if unsuitable. No pressure to complete.",
+        "fr": "Adapter ou ignorer si inadapté. Aucune obligation de terminer."
+      }
+    },
+    {
+      "id": "career.research",
+      "version": 1,
+      "dimension": "career",
+      "title": {
+        "en": "Understand a customer need",
+        "fr": "Comprendre un besoin client"
+      },
+      "criterion": {
+        "en": "Write one customer or stakeholder problem and one way to validate it.",
+        "fr": "Écrire un problème client ou métier et une façon de le valider."
+      },
+      "minutes": 15,
+      "effort": "standard",
+      "tags": [
+        "build",
+        "career"
+      ],
+      "evidence_kind": "self_reported",
+      "alternative": {
+        "minutes": 3,
+        "criterion": {
+          "en": "Write one question.",
+          "fr": "Écrire une question."
+        },
+        "effort": "micro"
+      },
+      "max_per_7_days": 3,
+      "recurring": false,
+      "safety_note": {
+        "en": "Adapt or skip if unsuitable. No pressure to complete.",
+        "fr": "Adapter ou ignorer si inadapté. Aucune obligation de terminer."
+      }
+    },
+    {
+      "id": "career.outreach",
+      "version": 1,
+      "dimension": "career",
+      "title": {
+        "en": "Make a professional connection",
+        "fr": "Créer un contact professionnel"
+      },
+      "criterion": {
+        "en": "Send one relevant, respectful professional message or prepare it for review.",
+        "fr": "Envoyer un message professionnel pertinent et respectueux ou le préparer."
+      },
+      "minutes": 10,
+      "effort": "standard",
+      "tags": [
+        "build",
+        "career"
+      ],
+      "evidence_kind": "self_reported",
+      "alternative": {
+        "minutes": 2,
+        "criterion": {
+          "en": "Draft one message.",
+          "fr": "Rédiger un message."
+        },
+        "effort": "micro"
+      },
+      "max_per_7_days": 3,
+      "recurring": false,
+      "safety_note": {
+        "en": "Adapt or skip if unsuitable. No pressure to complete.",
+        "fr": "Adapter ou ignorer si inadapté. Aucune obligation de terminer."
+      }
+    },
+    {
+      "id": "career.build",
+      "version": 1,
+      "dimension": "career",
+      "title": {
+        "en": "Build a small deliverable",
+        "fr": "Créer un petit livrable"
+      },
+      "criterion": {
+        "en": "Complete a defined piece of a project and record its status.",
+        "fr": "Terminer une partie définie d’un projet et noter son état."
+      },
+      "minutes": 25,
+      "effort": "stretch",
+      "tags": [
+        "apply",
+        "career"
+      ],
+      "evidence_kind": "self_reported",
+      "alternative": {
+        "minutes": 5,
+        "criterion": {
+          "en": "Complete one small step.",
+          "fr": "Terminer une petite étape."
+        },
+        "effort": "micro"
+      },
+      "max_per_7_days": 3,
+      "recurring": false,
+      "safety_note": {
+        "en": "Adapt or skip if unsuitable. No pressure to complete.",
+        "fr": "Adapter ou ignorer si inadapté. Aucune obligation de terminer."
+      }
+    },
+    {
+      "id": "career.milestone",
+      "version": 1,
+      "dimension": "career",
+      "title": {
+        "en": "Present or deliver your work",
+        "fr": "Présenter ou livrer votre travail"
+      },
+      "criterion": {
+        "en": "Share a chosen deliverable with a consenting reviewer or finish it privately.",
+        "fr": "Partager un livrable choisi avec une personne consentante ou le finaliser en privé."
+      },
+      "minutes": 30,
+      "effort": "milestone",
+      "tags": [
+        "apply",
+        "career",
+        "milestone"
+      ],
+      "evidence_kind": "self_reported",
+      "alternative": {
+        "minutes": 5,
+        "criterion": {
+          "en": "Prepare a reviewable excerpt.",
+          "fr": "Préparer un extrait à relire."
+        },
+        "effort": "micro"
+      },
+      "max_per_7_days": 1,
+      "recurring": false,
+      "safety_note": {
+        "en": "Adapt or skip if unsuitable. No pressure to complete.",
+        "fr": "Adapter ou ignorer si inadapté. Aucune obligation de terminer."
+      }
+    },
+    {
+      "id": "financial.review",
+      "version": 1,
+      "dimension": "financial",
+      "title": {
+        "en": "Review one expense",
+        "fr": "Examiner une dépense"
+      },
+      "criterion": {
+        "en": "Privately review one recent expense and its category.",
+        "fr": "Examiner en privé une dépense récente et sa catégorie."
+      },
+      "minutes": 5,
+      "effort": "micro",
+      "tags": [
+        "foundation",
+        "financial"
+      ],
+      "evidence_kind": "self_reported",
+      "alternative": {
+        "minutes": 1,
+        "criterion": {
+          "en": "Identify one category.",
+          "fr": "Identifier une catégorie."
+        },
+        "effort": "micro"
+      },
+      "max_per_7_days": 7,
+      "recurring": true,
+      "safety_note": {
+        "en": "Adapt or skip if unsuitable. No pressure to complete.",
+        "fr": "Adapter ou ignorer si inadapté. Aucune obligation de terminer."
+      }
+    },
+    {
+      "id": "financial.budget",
+      "version": 1,
+      "dimension": "financial",
+      "title": {
+        "en": "Draft a simple budget",
+        "fr": "Préparer un budget simple"
+      },
+      "criterion": {
+        "en": "List essential planned expenses and available resources privately.",
+        "fr": "Lister en privé les dépenses essentielles prévues et les ressources disponibles."
+      },
+      "minutes": 15,
+      "effort": "standard",
+      "tags": [
+        "foundation",
+        "financial"
+      ],
+      "evidence_kind": "self_reported",
+      "alternative": {
+        "minutes": 3,
+        "criterion": {
+          "en": "List one essential expense.",
+          "fr": "Lister une dépense essentielle."
+        },
+        "effort": "micro"
+      },
+      "max_per_7_days": 7,
+      "recurring": true,
+      "safety_note": {
+        "en": "Adapt or skip if unsuitable. No pressure to complete.",
+        "fr": "Adapter ou ignorer si inadapté. Aucune obligation de terminer."
+      }
+    },
+    {
+      "id": "financial.subscriptions",
+      "version": 1,
+      "dimension": "financial",
+      "title": {
+        "en": "Review recurring costs",
+        "fr": "Examiner les coûts récurrents"
+      },
+      "criterion": {
+        "en": "Review one recurring payment and decide whether it is useful; no automatic cancellation.",
+        "fr": "Examiner un paiement récurrent et décider de son utilité, sans annulation automatique."
+      },
+      "minutes": 10,
+      "effort": "standard",
+      "tags": [
+        "build",
+        "financial"
+      ],
+      "evidence_kind": "self_reported",
+      "alternative": {
+        "minutes": 2,
+        "criterion": {
+          "en": "Identify one recurring cost.",
+          "fr": "Identifier un coût récurrent."
+        },
+        "effort": "micro"
+      },
+      "max_per_7_days": 3,
+      "recurring": false,
+      "safety_note": {
+        "en": "Adapt or skip if unsuitable. No pressure to complete.",
+        "fr": "Adapter ou ignorer si inadapté. Aucune obligation de terminer."
+      }
+    },
+    {
+      "id": "financial.learn",
+      "version": 1,
+      "dimension": "financial",
+      "title": {
+        "en": "Learn one financial concept",
+        "fr": "Apprendre une notion financière"
+      },
+      "criterion": {
+        "en": "Read an educational source on a basic financial concept and summarize it.",
+        "fr": "Lire une source pédagogique sur une notion financière de base et la résumer."
+      },
+      "minutes": 10,
+      "effort": "standard",
+      "tags": [
+        "build",
+        "financial"
+      ],
+      "evidence_kind": "self_reported",
+      "alternative": {
+        "minutes": 2,
+        "criterion": {
+          "en": "Define one term.",
+          "fr": "Définir un terme."
+        },
+        "effort": "micro"
+      },
+      "max_per_7_days": 3,
+      "recurring": false,
+      "safety_note": {
+        "en": "Adapt or skip if unsuitable. No pressure to complete.",
+        "fr": "Adapter ou ignorer si inadapté. Aucune obligation de terminer."
+      }
+    },
+    {
+      "id": "financial.plan",
+      "version": 1,
+      "dimension": "financial",
+      "title": {
+        "en": "Plan a realistic saving habit",
+        "fr": "Préparer une habitude d’épargne réaliste"
+      },
+      "criterion": {
+        "en": "Review whether a voluntary saving amount fits essential costs; zero is acceptable.",
+        "fr": "Vérifier si une épargne volontaire est compatible avec les dépenses essentielles ; zéro est acceptable."
+      },
+      "minutes": 15,
+      "effort": "stretch",
+      "tags": [
+        "apply",
+        "financial"
+      ],
+      "evidence_kind": "self_reported",
+      "alternative": {
+        "minutes": 3,
+        "criterion": {
+          "en": "Note a question about your budget.",
+          "fr": "Noter une question sur votre budget."
+        },
+        "effort": "micro"
+      },
+      "max_per_7_days": 3,
+      "recurring": false,
+      "safety_note": {
+        "en": "Adapt or skip if unsuitable. No pressure to complete.",
+        "fr": "Adapter ou ignorer si inadapté. Aucune obligation de terminer."
+      }
+    },
+    {
+      "id": "financial.milestone",
+      "version": 1,
+      "dimension": "financial",
+      "title": {
+        "en": "Complete a financial review",
+        "fr": "Faire un bilan financier"
+      },
+      "criterion": {
+        "en": "Review your own budget or spending goal; record only a non-sensitive milestone if desired.",
+        "fr": "Examiner votre budget ou objectif de dépenses ; noter une étape non sensible si souhaité."
+      },
+      "minutes": 20,
+      "effort": "milestone",
+      "tags": [
+        "apply",
+        "financial",
+        "milestone"
+      ],
+      "evidence_kind": "self_reported",
+      "alternative": {
+        "minutes": 5,
+        "criterion": {
+          "en": "Review one budget category.",
+          "fr": "Examiner une catégorie budgétaire."
+        },
+        "effort": "micro"
+      },
+      "max_per_7_days": 1,
+      "recurring": false,
+      "safety_note": {
+        "en": "Adapt or skip if unsuitable. No pressure to complete.",
+        "fr": "Adapter ou ignorer si inadapté. Aucune obligation de terminer."
+      }
+    },
+    {
+      "id": "emotional.checkin",
+      "version": 1,
+      "dimension": "emotional",
+      "title": {
+        "en": "Pause and check in",
+        "fr": "Faire une pause et un point"
+      },
+      "criterion": {
+        "en": "Take 5 minutes to notice how you feel without judging it; notes optional.",
+        "fr": "Prendre 5 minutes pour remarquer votre état sans jugement ; notes facultatives."
+      },
+      "minutes": 5,
+      "effort": "micro",
+      "tags": [
+        "foundation",
+        "emotional"
+      ],
+      "evidence_kind": "self_reported",
+      "alternative": {
+        "minutes": 1,
+        "criterion": {
+          "en": "Take a brief pause.",
+          "fr": "Faire une courte pause."
+        },
+        "effort": "micro"
+      },
+      "max_per_7_days": 7,
+      "recurring": true,
+      "safety_note": {
+        "en": "Adapt or skip if unsuitable. No pressure to complete.",
+        "fr": "Adapter ou ignorer si inadapté. Aucune obligation de terminer."
+      }
+    },
+    {
+      "id": "emotional.reflect",
+      "version": 1,
+      "dimension": "emotional",
+      "title": {
+        "en": "Reflect on one good moment",
+        "fr": "Réfléchir à un bon moment"
+      },
+      "criterion": {
+        "en": "Recall one moment that mattered today; private notes optional.",
+        "fr": "Se rappeler un moment important de la journée ; notes privées facultatives."
+      },
+      "minutes": 5,
+      "effort": "micro",
+      "tags": [
+        "foundation",
+        "emotional"
+      ],
+      "evidence_kind": "self_reported",
+      "alternative": {
+        "minutes": 1,
+        "criterion": {
+          "en": "Name one moment.",
+          "fr": "Nommer un moment."
+        },
+        "effort": "micro"
+      },
+      "max_per_7_days": 7,
+      "recurring": true,
+      "safety_note": {
+        "en": "Adapt or skip if unsuitable. No pressure to complete.",
+        "fr": "Adapter ou ignorer si inadapté. Aucune obligation de terminer."
+      }
+    },
+    {
+      "id": "emotional.break",
+      "version": 1,
+      "dimension": "emotional",
+      "title": {
+        "en": "Take a restorative break",
+        "fr": "Prendre une pause réparatrice"
+      },
+      "criterion": {
+        "en": "Take 10 minutes away from a demanding task if possible.",
+        "fr": "Prendre 10 minutes loin d’une tâche exigeante si possible."
+      },
+      "minutes": 10,
+      "effort": "standard",
+      "tags": [
+        "build",
+        "emotional"
+      ],
+      "evidence_kind": "self_reported",
+      "alternative": {
+        "minutes": 2,
+        "criterion": {
+          "en": "Take a 2-minute break.",
+          "fr": "Faire une pause de 2 minutes."
+        },
+        "effort": "micro"
+      },
+      "max_per_7_days": 3,
+      "recurring": false,
+      "safety_note": {
+        "en": "Adapt or skip if unsuitable. No pressure to complete.",
+        "fr": "Adapter ou ignorer si inadapté. Aucune obligation de terminer."
+      }
+    },
+    {
+      "id": "emotional.boundary",
+      "version": 1,
+      "dimension": "emotional",
+      "title": {
+        "en": "Identify a helpful boundary",
+        "fr": "Identifier une limite utile"
+      },
+      "criterion": {
+        "en": "Identify one realistic boundary that would protect your time or energy.",
+        "fr": "Identifier une limite réaliste pour protéger votre temps ou votre énergie."
+      },
+      "minutes": 10,
+      "effort": "standard",
+      "tags": [
+        "build",
+        "emotional"
+      ],
+      "evidence_kind": "self_reported",
+      "alternative": {
+        "minutes": 2,
+        "criterion": {
+          "en": "Name one need.",
+          "fr": "Nommer un besoin."
+        },
+        "effort": "micro"
+      },
+      "max_per_7_days": 3,
+      "recurring": false,
+      "safety_note": {
+        "en": "Adapt or skip if unsuitable. No pressure to complete.",
+        "fr": "Adapter ou ignorer si inadapté. Aucune obligation de terminer."
+      }
+    },
+    {
+      "id": "emotional.support",
+      "version": 1,
+      "dimension": "emotional",
+      "title": {
+        "en": "Make room for support",
+        "fr": "Faire de la place au soutien"
+      },
+      "criterion": {
+        "en": "Identify a trusted source of support or a practical way to ask for help if desired.",
+        "fr": "Identifier une source de soutien de confiance ou une façon de demander de l’aide si souhaité."
+      },
+      "minutes": 10,
+      "effort": "standard",
+      "tags": [
+        "apply",
+        "emotional"
+      ],
+      "evidence_kind": "self_reported",
+      "alternative": {
+        "minutes": 2,
+        "criterion": {
+          "en": "Name one possible source of support.",
+          "fr": "Nommer une source de soutien possible."
+        },
+        "effort": "micro"
+      },
+      "max_per_7_days": 3,
+      "recurring": false,
+      "safety_note": {
+        "en": "Adapt or skip if unsuitable. No pressure to complete.",
+        "fr": "Adapter ou ignorer si inadapté. Aucune obligation de terminer."
+      }
+    },
+    {
+      "id": "emotional.milestone",
+      "version": 1,
+      "dimension": "emotional",
+      "title": {
+        "en": "Review a supportive routine",
+        "fr": "Faire le bilan d’une routine aidante"
+      },
+      "criterion": {
+        "en": "Review a self-selected routine and decide what to keep or change.",
+        "fr": "Examiner une routine choisie et décider quoi conserver ou modifier."
+      },
+      "minutes": 15,
+      "effort": "milestone",
+      "tags": [
+        "apply",
+        "emotional",
+        "milestone"
+      ],
+      "evidence_kind": "self_reported",
+      "alternative": {
+        "minutes": 3,
+        "criterion": {
+          "en": "Identify one useful element.",
+          "fr": "Identifier un élément utile."
+        },
+        "effort": "micro"
+      },
+      "max_per_7_days": 1,
+      "recurring": false,
+      "safety_note": {
+        "en": "Adapt or skip if unsuitable. No pressure to complete.",
+        "fr": "Adapter ou ignorer si inadapté. Aucune obligation de terminer."
+      }
+    },
+    {
+      "id": "lifestyle.tidy",
+      "version": 1,
+      "dimension": "lifestyle",
+      "title": {
+        "en": "Reset one small space",
+        "fr": "Ranger un petit espace"
+      },
+      "criterion": {
+        "en": "Spend 5 minutes making one useful space easier to use.",
+        "fr": "Consacrer 5 minutes à rendre un espace plus pratique."
+      },
+      "minutes": 5,
+      "effort": "micro",
+      "tags": [
+        "foundation",
+        "lifestyle"
+      ],
+      "evidence_kind": "self_reported",
+      "alternative": {
+        "minutes": 1,
+        "criterion": {
+          "en": "Put away one item.",
+          "fr": "Ranger un objet."
+        },
+        "effort": "micro"
+      },
+      "max_per_7_days": 7,
+      "recurring": true,
+      "safety_note": {
+        "en": "Adapt or skip if unsuitable. No pressure to complete.",
+        "fr": "Adapter ou ignorer si inadapté. Aucune obligation de terminer."
+      }
+    },
+    {
+      "id": "lifestyle.prepare",
+      "version": 1,
+      "dimension": "lifestyle",
+      "title": {
+        "en": "Prepare for tomorrow",
+        "fr": "Préparer la journée de demain"
+      },
+      "criterion": {
+        "en": "Prepare one practical item or arrangement for tomorrow.",
+        "fr": "Préparer un objet ou une disposition pratique pour demain."
+      },
+      "minutes": 10,
+      "effort": "standard",
+      "tags": [
+        "foundation",
+        "lifestyle"
+      ],
+      "evidence_kind": "self_reported",
+      "alternative": {
+        "minutes": 2,
+        "criterion": {
+          "en": "Choose one item to prepare.",
+          "fr": "Choisir un objet à préparer."
+        },
+        "effort": "micro"
+      },
+      "max_per_7_days": 7,
+      "recurring": true,
+      "safety_note": {
+        "en": "Adapt or skip if unsuitable. No pressure to complete.",
+        "fr": "Adapter ou ignorer si inadapté. Aucune obligation de terminer."
+      }
+    },
+    {
+      "id": "lifestyle.explore",
+      "version": 1,
+      "dimension": "lifestyle",
+      "title": {
+        "en": "Explore something new",
+        "fr": "Explorer une nouveauté"
+      },
+      "criterion": {
+        "en": "Identify a safe, accessible new place or activity and learn one thing about it.",
+        "fr": "Identifier un lieu ou une activité nouvelle, sûre et accessible, et apprendre un élément à son sujet."
+      },
+      "minutes": 15,
+      "effort": "standard",
+      "tags": [
+        "build",
+        "lifestyle"
+      ],
+      "evidence_kind": "self_reported",
+      "alternative": {
+        "minutes": 3,
+        "criterion": {
+          "en": "Find one idea.",
+          "fr": "Trouver une idée."
+        },
+        "effort": "micro"
+      },
+      "max_per_7_days": 3,
+      "recurring": false,
+      "safety_note": {
+        "en": "Adapt or skip if unsuitable. No pressure to complete.",
+        "fr": "Adapter ou ignorer si inadapté. Aucune obligation de terminer."
+      }
+    },
+    {
+      "id": "lifestyle.admin",
+      "version": 1,
+      "dimension": "lifestyle",
+      "title": {
+        "en": "Handle one practical task",
+        "fr": "Gérer une tâche pratique"
+      },
+      "criterion": {
+        "en": "Complete or schedule one small administrative task.",
+        "fr": "Terminer ou planifier une petite tâche administrative."
+      },
+      "minutes": 10,
+      "effort": "standard",
+      "tags": [
+        "build",
+        "lifestyle"
+      ],
+      "evidence_kind": "self_reported",
+      "alternative": {
+        "minutes": 2,
+        "criterion": {
+          "en": "Identify the next step.",
+          "fr": "Identifier la prochaine étape."
+        },
+        "effort": "micro"
+      },
+      "max_per_7_days": 3,
+      "recurring": false,
+      "safety_note": {
+        "en": "Adapt or skip if unsuitable. No pressure to complete.",
+        "fr": "Adapter ou ignorer si inadapté. Aucune obligation de terminer."
+      }
+    },
+    {
+      "id": "lifestyle.experience",
+      "version": 1,
+      "dimension": "lifestyle",
+      "title": {
+        "en": "Make time for an experience",
+        "fr": "Prévoir une expérience"
+      },
+      "criterion": {
+        "en": "Spend 20 minutes on a chosen enjoyable, accessible offline activity.",
+        "fr": "Consacrer 20 minutes à une activité hors écran agréable et accessible."
+      },
+      "minutes": 20,
+      "effort": "stretch",
+      "tags": [
+        "apply",
+        "lifestyle"
+      ],
+      "evidence_kind": "self_reported",
+      "alternative": {
+        "minutes": 5,
+        "criterion": {
+          "en": "Spend 5 minutes on it.",
+          "fr": "Y consacrer 5 minutes."
+        },
+        "effort": "micro"
+      },
+      "max_per_7_days": 3,
+      "recurring": false,
+      "safety_note": {
+        "en": "Adapt or skip if unsuitable. No pressure to complete.",
+        "fr": "Adapter ou ignorer si inadapté. Aucune obligation de terminer."
+      }
+    },
+    {
+      "id": "lifestyle.milestone",
+      "version": 1,
+      "dimension": "lifestyle",
+      "title": {
+        "en": "Complete a personal experience goal",
+        "fr": "Réaliser un objectif d’expérience"
+      },
+      "criterion": {
+        "en": "Complete a previously chosen safe, accessible personal experience and record one takeaway.",
+        "fr": "Réaliser une expérience personnelle sûre et accessible choisie auparavant et noter un enseignement."
+      },
+      "minutes": 30,
+      "effort": "milestone",
+      "tags": [
+        "apply",
+        "lifestyle",
+        "milestone"
+      ],
+      "evidence_kind": "self_reported",
+      "alternative": {
+        "minutes": 5,
+        "criterion": {
+          "en": "Complete one small part.",
+          "fr": "Réaliser une petite partie."
+        },
+        "effort": "micro"
+      },
+      "max_per_7_days": 1,
+      "recurring": false,
+      "safety_note": {
+        "en": "Adapt or skip if unsuitable. No pressure to complete.",
+        "fr": "Adapter ou ignorer si inadapté. Aucune obligation de terminer."
+      }
+    }
+  ]
+}

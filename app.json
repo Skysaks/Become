@@ -1,0 +1,54 @@
+{
+  "expo": {
+    "name": "BECOME",
+    "slug": "become",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "app.become.alpha"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#111513",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "app.become.alpha"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "output": "single",
+      "bundler": "metro"
+    },
+    "plugins": [
+      [
+        "expo-router",
+        {
+          "asyncRoutes": {
+            "web": false,
+            "default": "development"
+          }
+        }
+      ],
+      "expo-status-bar",
+      "expo-sqlite",
+      "expo-localization",
+      "expo-sharing"
+    ],
+    "scheme": "become",
+    "backgroundColor": "#111513",
+    "experiments": {
+      "typedRoutes": false
+    },
+    "splash": {
+      "backgroundColor": "#111513",
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain"
+    }
+  }
+}

@@ -1,0 +1,44 @@
+# Dépendances
+node_modules/
+
+# Expo / Metro
+.expo/
+.web-export/
+dist-smoke/
+web-build/
+expo-env.d.ts
+.metro-health-check*
+*.tsbuildinfo
+
+# Natif généré (Continuous Native Generation)
+/ios
+/android
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.pem
+
+# Sorties de tests et site préparé pour gh-pages
+test-results/
+playwright-report/
+blob-report/
+_site/
+coverage/
+
+# Termes personnels du contrôle de confidentialité (jamais publiés)
+.prive-termes.txt
+
+# Systèmes, éditeurs, secrets
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.log
+.env
+.env.*
+!.env.example
+*.sqlite
+*.db

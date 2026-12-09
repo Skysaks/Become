@@ -1,0 +1,649 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "id": "reset",
+      "version": 1,
+      "title": {
+        "en": "The Reset",
+        "fr": "Le nouveau départ"
+      },
+      "duration_days": 30,
+      "dimensions": [
+        "discipline",
+        "lifestyle",
+        "emotional"
+      ],
+      "default_daily_minutes": 20,
+      "default_core_count": 2,
+      "phases": [
+        {
+          "id": "foundation",
+          "start_day": 1,
+          "end_day": 10,
+          "title": {
+            "en": "Foundation",
+            "fr": "Fondations"
+          },
+          "quest_ids": [
+            "discipline.priority",
+            "discipline.focus",
+            "emotional.checkin",
+            "emotional.reflect",
+            "lifestyle.tidy",
+            "lifestyle.prepare",
+            "discipline.environment"
+          ],
+          "milestone_ids": [
+            "discipline.milestone"
+          ]
+        },
+        {
+          "id": "build",
+          "start_day": 11,
+          "end_day": 20,
+          "title": {
+            "en": "Build",
+            "fr": "Construction"
+          },
+          "quest_ids": [
+            "discipline.environment",
+            "discipline.plan",
+            "emotional.break",
+            "emotional.boundary",
+            "lifestyle.explore",
+            "lifestyle.admin",
+            "discipline.priority",
+            "emotional.checkin",
+            "emotional.reflect",
+            "lifestyle.tidy"
+          ],
+          "milestone_ids": [
+            "discipline.milestone"
+          ]
+        },
+        {
+          "id": "apply",
+          "start_day": 21,
+          "end_day": 30,
+          "title": {
+            "en": "Apply",
+            "fr": "Application"
+          },
+          "quest_ids": [
+            "discipline.finish",
+            "emotional.support",
+            "lifestyle.experience",
+            "discipline.priority",
+            "discipline.environment",
+            "emotional.checkin",
+            "emotional.reflect",
+            "lifestyle.tidy"
+          ],
+          "milestone_ids": [
+            "discipline.milestone"
+          ]
+        }
+      ],
+      "description": {
+        "en": "Build a sustainable routine around the reset, with flexible goals and a final review.",
+        "fr": "Construire une routine durable autour de « Le nouveau départ », avec des objectifs flexibles et un bilan final."
+      }
+    },
+    {
+      "id": "movement",
+      "version": 1,
+      "title": {
+        "en": "Move Your Way",
+        "fr": "Bouger à votre rythme"
+      },
+      "duration_days": 66,
+      "dimensions": [
+        "physical",
+        "lifestyle"
+      ],
+      "default_daily_minutes": 20,
+      "default_core_count": 2,
+      "phases": [
+        {
+          "id": "foundation",
+          "start_day": 1,
+          "end_day": 22,
+          "title": {
+            "en": "Foundation",
+            "fr": "Fondations"
+          },
+          "quest_ids": [
+            "physical.walk",
+            "physical.mobility",
+            "lifestyle.tidy",
+            "lifestyle.prepare",
+            "physical.recovery"
+          ],
+          "milestone_ids": [
+            "physical.milestone"
+          ]
+        },
+        {
+          "id": "build",
+          "start_day": 23,
+          "end_day": 44,
+          "title": {
+            "en": "Build",
+            "fr": "Construction"
+          },
+          "quest_ids": [
+            "physical.activity",
+            "physical.recovery",
+            "lifestyle.explore",
+            "lifestyle.admin",
+            "physical.mobility",
+            "lifestyle.tidy"
+          ],
+          "milestone_ids": [
+            "physical.milestone"
+          ]
+        },
+        {
+          "id": "apply",
+          "start_day": 45,
+          "end_day": 66,
+          "title": {
+            "en": "Apply",
+            "fr": "Application"
+          },
+          "quest_ids": [
+            "physical.practice",
+            "lifestyle.experience",
+            "physical.mobility",
+            "physical.recovery",
+            "lifestyle.tidy"
+          ],
+          "milestone_ids": [
+            "physical.milestone"
+          ]
+        }
+      ],
+      "description": {
+        "en": "Build a sustainable routine around move your way, with flexible goals and a final review.",
+        "fr": "Construire une routine durable autour de « Bouger à votre rythme », avec des objectifs flexibles et un bilan final."
+      }
+    },
+    {
+      "id": "deep_work",
+      "version": 1,
+      "title": {
+        "en": "Deep Work",
+        "fr": "Concentration profonde"
+      },
+      "duration_days": 30,
+      "dimensions": [
+        "discipline",
+        "cognitive"
+      ],
+      "default_daily_minutes": 20,
+      "default_core_count": 2,
+      "phases": [
+        {
+          "id": "foundation",
+          "start_day": 1,
+          "end_day": 10,
+          "title": {
+            "en": "Foundation",
+            "fr": "Fondations"
+          },
+          "quest_ids": [
+            "cognitive.read",
+            "cognitive.recall",
+            "discipline.priority",
+            "discipline.focus",
+            "discipline.environment"
+          ],
+          "milestone_ids": [
+            "discipline.milestone"
+          ]
+        },
+        {
+          "id": "build",
+          "start_day": 11,
+          "end_day": 20,
+          "title": {
+            "en": "Build",
+            "fr": "Construction"
+          },
+          "quest_ids": [
+            "cognitive.verify",
+            "cognitive.explain",
+            "discipline.environment",
+            "discipline.plan",
+            "cognitive.recall",
+            "discipline.priority"
+          ],
+          "milestone_ids": [
+            "discipline.milestone"
+          ]
+        },
+        {
+          "id": "apply",
+          "start_day": 21,
+          "end_day": 30,
+          "title": {
+            "en": "Apply",
+            "fr": "Application"
+          },
+          "quest_ids": [
+            "cognitive.practice",
+            "discipline.finish",
+            "cognitive.recall",
+            "discipline.priority",
+            "discipline.environment"
+          ],
+          "milestone_ids": [
+            "discipline.milestone"
+          ]
+        }
+      ],
+      "description": {
+        "en": "Build a sustainable routine around deep work, with flexible goals and a final review.",
+        "fr": "Construire une routine durable autour de « Concentration profonde », avec des objectifs flexibles et un bilan final."
+      }
+    },
+    {
+      "id": "builder",
+      "version": 1,
+      "title": {
+        "en": "The Builder’s Arc",
+        "fr": "Le parcours du bâtisseur"
+      },
+      "duration_days": 90,
+      "dimensions": [
+        "career",
+        "discipline"
+      ],
+      "default_daily_minutes": 20,
+      "default_core_count": 2,
+      "phases": [
+        {
+          "id": "foundation",
+          "start_day": 1,
+          "end_day": 30,
+          "title": {
+            "en": "Foundation",
+            "fr": "Fondations"
+          },
+          "quest_ids": [
+            "discipline.priority",
+            "discipline.focus",
+            "career.next",
+            "career.portfolio",
+            "discipline.environment"
+          ],
+          "milestone_ids": [
+            "career.milestone"
+          ]
+        },
+        {
+          "id": "build",
+          "start_day": 31,
+          "end_day": 60,
+          "title": {
+            "en": "Build",
+            "fr": "Construction"
+          },
+          "quest_ids": [
+            "discipline.environment",
+            "discipline.plan",
+            "career.research",
+            "career.outreach",
+            "discipline.priority",
+            "career.next"
+          ],
+          "milestone_ids": [
+            "career.milestone"
+          ]
+        },
+        {
+          "id": "apply",
+          "start_day": 61,
+          "end_day": 90,
+          "title": {
+            "en": "Apply",
+            "fr": "Application"
+          },
+          "quest_ids": [
+            "discipline.finish",
+            "career.build",
+            "discipline.priority",
+            "discipline.environment",
+            "career.next"
+          ],
+          "milestone_ids": [
+            "career.milestone"
+          ]
+        }
+      ],
+      "description": {
+        "en": "Build a sustainable routine around the builder’s arc, with flexible goals and a final review.",
+        "fr": "Construire une routine durable autour de « Le parcours du bâtisseur », avec des objectifs flexibles et un bilan final."
+      }
+    },
+    {
+      "id": "learning",
+      "version": 1,
+      "title": {
+        "en": "Learn & Apply",
+        "fr": "Apprendre et appliquer"
+      },
+      "duration_days": 30,
+      "dimensions": [
+        "cognitive",
+        "discipline"
+      ],
+      "default_daily_minutes": 20,
+      "default_core_count": 2,
+      "phases": [
+        {
+          "id": "foundation",
+          "start_day": 1,
+          "end_day": 10,
+          "title": {
+            "en": "Foundation",
+            "fr": "Fondations"
+          },
+          "quest_ids": [
+            "cognitive.read",
+            "cognitive.recall",
+            "discipline.priority",
+            "discipline.focus",
+            "discipline.environment"
+          ],
+          "milestone_ids": [
+            "cognitive.milestone"
+          ]
+        },
+        {
+          "id": "build",
+          "start_day": 11,
+          "end_day": 20,
+          "title": {
+            "en": "Build",
+            "fr": "Construction"
+          },
+          "quest_ids": [
+            "cognitive.verify",
+            "cognitive.explain",
+            "discipline.environment",
+            "discipline.plan",
+            "cognitive.recall",
+            "discipline.priority"
+          ],
+          "milestone_ids": [
+            "cognitive.milestone"
+          ]
+        },
+        {
+          "id": "apply",
+          "start_day": 21,
+          "end_day": 30,
+          "title": {
+            "en": "Apply",
+            "fr": "Application"
+          },
+          "quest_ids": [
+            "cognitive.practice",
+            "discipline.finish",
+            "cognitive.recall",
+            "discipline.priority",
+            "discipline.environment"
+          ],
+          "milestone_ids": [
+            "cognitive.milestone"
+          ]
+        }
+      ],
+      "description": {
+        "en": "Build a sustainable routine around learn & apply, with flexible goals and a final review.",
+        "fr": "Construire une routine durable autour de « Apprendre et appliquer », avec des objectifs flexibles et un bilan final."
+      }
+    },
+    {
+      "id": "connections",
+      "version": 1,
+      "title": {
+        "en": "Social Renaissance",
+        "fr": "Renouveau relationnel"
+      },
+      "duration_days": 30,
+      "dimensions": [
+        "social",
+        "emotional"
+      ],
+      "default_daily_minutes": 20,
+      "default_core_count": 2,
+      "phases": [
+        {
+          "id": "foundation",
+          "start_day": 1,
+          "end_day": 10,
+          "title": {
+            "en": "Foundation",
+            "fr": "Fondations"
+          },
+          "quest_ids": [
+            "social.message",
+            "social.listen",
+            "emotional.checkin",
+            "emotional.reflect",
+            "social.thanks"
+          ],
+          "milestone_ids": [
+            "social.milestone"
+          ]
+        },
+        {
+          "id": "build",
+          "start_day": 11,
+          "end_day": 20,
+          "title": {
+            "en": "Build",
+            "fr": "Construction"
+          },
+          "quest_ids": [
+            "social.thanks",
+            "social.conversation",
+            "emotional.break",
+            "emotional.boundary",
+            "social.message",
+            "emotional.checkin",
+            "emotional.reflect"
+          ],
+          "milestone_ids": [
+            "social.milestone"
+          ]
+        },
+        {
+          "id": "apply",
+          "start_day": 21,
+          "end_day": 30,
+          "title": {
+            "en": "Apply",
+            "fr": "Application"
+          },
+          "quest_ids": [
+            "social.event",
+            "emotional.support",
+            "social.message",
+            "social.thanks",
+            "emotional.checkin",
+            "emotional.reflect"
+          ],
+          "milestone_ids": [
+            "social.milestone"
+          ]
+        }
+      ],
+      "description": {
+        "en": "Build a sustainable routine around social renaissance, with flexible goals and a final review.",
+        "fr": "Construire une routine durable autour de « Renouveau relationnel », avec des objectifs flexibles et un bilan final."
+      }
+    },
+    {
+      "id": "financial_foundations",
+      "version": 1,
+      "title": {
+        "en": "Financial Foundations",
+        "fr": "Bases financières"
+      },
+      "duration_days": 66,
+      "dimensions": [
+        "financial",
+        "discipline"
+      ],
+      "default_daily_minutes": 20,
+      "default_core_count": 2,
+      "phases": [
+        {
+          "id": "foundation",
+          "start_day": 1,
+          "end_day": 22,
+          "title": {
+            "en": "Foundation",
+            "fr": "Fondations"
+          },
+          "quest_ids": [
+            "discipline.priority",
+            "discipline.focus",
+            "financial.review",
+            "financial.budget",
+            "discipline.environment"
+          ],
+          "milestone_ids": [
+            "financial.milestone"
+          ]
+        },
+        {
+          "id": "build",
+          "start_day": 23,
+          "end_day": 44,
+          "title": {
+            "en": "Build",
+            "fr": "Construction"
+          },
+          "quest_ids": [
+            "discipline.environment",
+            "discipline.plan",
+            "financial.subscriptions",
+            "financial.learn",
+            "discipline.priority",
+            "financial.review"
+          ],
+          "milestone_ids": [
+            "financial.milestone"
+          ]
+        },
+        {
+          "id": "apply",
+          "start_day": 45,
+          "end_day": 66,
+          "title": {
+            "en": "Apply",
+            "fr": "Application"
+          },
+          "quest_ids": [
+            "discipline.finish",
+            "financial.plan",
+            "discipline.priority",
+            "discipline.environment",
+            "financial.review"
+          ],
+          "milestone_ids": [
+            "financial.milestone"
+          ]
+        }
+      ],
+      "description": {
+        "en": "Build a sustainable routine around financial foundations, with flexible goals and a final review.",
+        "fr": "Construire une routine durable autour de « Bases financières », avec des objectifs flexibles et un bilan final."
+      }
+    },
+    {
+      "id": "exploration",
+      "version": 1,
+      "title": {
+        "en": "Everyday Exploration",
+        "fr": "Exploration quotidienne"
+      },
+      "duration_days": 7,
+      "dimensions": [
+        "lifestyle",
+        "social"
+      ],
+      "default_daily_minutes": 10,
+      "default_core_count": 2,
+      "phases": [
+        {
+          "id": "foundation",
+          "start_day": 1,
+          "end_day": 2,
+          "title": {
+            "en": "Foundation",
+            "fr": "Fondations"
+          },
+          "quest_ids": [
+            "social.message",
+            "social.listen",
+            "lifestyle.tidy",
+            "lifestyle.prepare",
+            "social.thanks"
+          ],
+          "milestone_ids": [
+            "lifestyle.milestone"
+          ]
+        },
+        {
+          "id": "build",
+          "start_day": 3,
+          "end_day": 4,
+          "title": {
+            "en": "Build",
+            "fr": "Construction"
+          },
+          "quest_ids": [
+            "social.thanks",
+            "social.conversation",
+            "lifestyle.explore",
+            "lifestyle.admin",
+            "social.message",
+            "lifestyle.tidy"
+          ],
+          "milestone_ids": [
+            "lifestyle.milestone"
+          ]
+        },
+        {
+          "id": "apply",
+          "start_day": 5,
+          "end_day": 7,
+          "title": {
+            "en": "Apply",
+            "fr": "Application"
+          },
+          "quest_ids": [
+            "social.event",
+            "lifestyle.experience",
+            "social.message",
+            "social.thanks",
+            "lifestyle.tidy"
+          ],
+          "milestone_ids": [
+            "lifestyle.milestone"
+          ]
+        }
+      ],
+      "description": {
+        "en": "Build a sustainable routine around everyday exploration, with flexible goals and a final review.",
+        "fr": "Construire une routine durable autour de « Exploration quotidienne », avec des objectifs flexibles et un bilan final."
+      }
+    }
+  ]
+}
