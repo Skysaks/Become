@@ -10,10 +10,16 @@ function stamp(): string {
 }
 
 /** Writes the export to the cache directory and opens the system share sheet. */
-export async function shareExport(json: string): Promise<'shared' | 'unavailable'> {
+export async function shareExport(json: string): Promise<'shared' | 'copied' | 'unavailable'> {
   if (Platform.OS === 'web') {
-    downloadOnWeb(json, `${PREFIX}export-${stamp()}.json`);
-    return 'shared';
+    // Downloads are refused in sandboxed frames: copy first, download as a fallback.
+    try {
+      await navigator.clipboard.writeText(json);
+      return 'copied';
+    } catch {
+      downloadOnWeb(json, `${PREFIX}export-${stamp()}.json`);
+      return 'shared';
+    }
   }
   const file = new File(Paths.cache, `${PREFIX}export-${stamp()}.json`);
   file.create({ overwrite: true });

@@ -16,6 +16,7 @@ import {
   type StyleProp,
   type TextStyle,
   type ViewStyle,
+  useWindowDimensions,
 } from 'react-native';
 import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context';
 import type { Dimension } from '@/domain/types';
@@ -23,6 +24,14 @@ import type { StringKey } from '@/i18n';
 import { useApp } from './AppProvider';
 import { DimensionGlyph, Icon, type IconName } from './art';
 import { DIMENSION_COLORS, MIN_TOUCH, RADIUS, SPACE, TYPE, type Palette } from './theme';
+
+/** On wide web screens the app is shown as a phone-width column. */
+export const WEB_MAX_WIDTH = 520;
+
+export function useContentWidth(): number {
+  const { width } = useWindowDimensions();
+  return Platform.OS === 'web' ? Math.min(width, WEB_MAX_WIDTH) : width;
+}
 
 export function usePalette(): Palette {
   return useApp().palette;
@@ -473,10 +482,23 @@ export function ErrorNote({ code, message }: { code?: string | null; message?: s
   );
 }
 
+interface ConfirmRequest {
+  title: string;
+  message: string;
+  confirmLabel: string;
+  cancelLabel: string;
+  destructive: boolean;
+  resolve: (ok: boolean) => void;
+}
+
+let pushConfirm: ((r: ConfirmRequest) => void) | null = null;
+
+/** Native: system alert. Web (including sandboxed frames where window.confirm is refused): in-app dialog. */
 export function confirm(title: string, message: string, confirmLabel: string, cancelLabel: string, destructive = false): Promise<boolean> {
   if (Platform.OS === 'web') {
-    const w = globalThis as unknown as { confirm?: (m: string) => boolean };
-    return Promise.resolve(w.confirm ? w.confirm(`${title}\n\n${message}`) : true);
+    if (!pushConfirm) return Promise.resolve(false);
+    const push = pushConfirm;
+    return new Promise((resolve) => push({ title, message, confirmLabel, cancelLabel, destructive, resolve }));
   }
   return new Promise((resolve) => {
     Alert.alert(title, message, [
@@ -484,6 +506,34 @@ export function confirm(title: string, message: string, confirmLabel: string, ca
       { text: confirmLabel, style: destructive ? 'destructive' : 'default', onPress: () => resolve(true) },
     ]);
   });
+}
+
+export function ConfirmHost() {
+  const p = usePalette();
+  const [req, setReq] = useState<ConfirmRequest | null>(null);
+  useEffect(() => {
+    pushConfirm = (r) => setReq(r);
+    return () => {
+      pushConfirm = null;
+    };
+  }, []);
+  if (!req) return null;
+  const close = (ok: boolean) => {
+    req.resolve(ok);
+    setReq(null);
+  };
+  return (
+    <View style={[StyleSheet.absoluteFill, { backgroundColor: p.overlay, justifyContent: 'center', padding: SPACE.xl }]} accessibilityViewIsModal>
+      <View accessibilityRole="alert" style={[styles.card, { backgroundColor: p.surface, borderColor: p.border, gap: SPACE.md, maxWidth: 440, width: '100%', alignSelf: 'center' }]}>
+        <Txt variant="lead">{req.title}</Txt>
+        <Txt muted>{req.message}</Txt>
+        <Row gap={SPACE.sm} style={{ marginTop: SPACE.sm }}>
+          <Button label={req.cancelLabel} kind="ghost" style={{ flex: 1 }} onPress={() => close(false)} />
+          <Button label={req.confirmLabel} kind={req.destructive ? 'danger' : 'primary'} style={{ flex: 1 }} onPress={() => close(true)} />
+        </Row>
+      </View>
+    </View>
+  );
 }
 
 // ---- Celebration toast: 200–450 ms entrance; level-up 800 ms; reduced motion => static text ----

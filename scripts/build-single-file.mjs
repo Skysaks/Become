@@ -49,8 +49,14 @@ if (/(src|href)="(https?:)?\/\//i.test(html) || /src="\/_expo/.test(html)) throw
 
 rmSync(EXPORT_DIR, { recursive: true, force: true });
 if (check) {
-  if (!existsSync(OUT) || readFileSync(OUT, 'utf8') !== html) {
+  const current = existsSync(OUT) ? readFileSync(OUT, 'utf8') : '';
+  if (current !== html) {
+    let i = 0;
+    while (i < current.length && current[i] === html[i]) i++;
     console.error(`${OUT} is out of date: run "npm run build" and commit the result.`);
+    console.error(`first difference at character ${i} (committed ${current.length}, fresh ${html.length}):`);
+    console.error(`  committed: ${JSON.stringify(current.slice(Math.max(0, i - 120), i + 120))}`);
+    console.error(`  fresh:     ${JSON.stringify(html.slice(Math.max(0, i - 120), i + 120))}`);
     process.exit(1);
   }
   console.log(`${OUT} matches the sources.`);

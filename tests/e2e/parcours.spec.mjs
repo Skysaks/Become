@@ -82,3 +82,23 @@ test('fonctionne sous un sous-chemin (GitHub Pages)', async ({ page }) => {
     server.close();
   }
 });
+
+test('confirmation intégrée : mise en pause puis reprise', async ({ page }) => {
+  const report = await guard(page);
+  await page.goto(URL_FILE);
+  await page.getByRole('button', { name: 'Start my profile' }).click();
+  await page.getByRole('button', { name: 'Continue' }).click();
+  await page.getByRole('checkbox', { name: 'Lifestyle' }).click();
+  for (let i = 0; i < 4; i++) await page.getByRole('button', { name: 'Continue' }).click();
+  await page.getByRole('button', { name: 'Start my campaign' }).click();
+  await page.getByRole('tab', { name: 'Journey' }).click();
+  await page.getByRole('button', { name: 'Pause campaign' }).click();
+  await expect(page.getByRole('alert')).toBeVisible();
+  await page.getByRole('button', { name: 'Confirm' }).click();
+  await page.getByRole('tab', { name: 'Today' }).click();
+  const pausedCard = page.getByText('Paused days do not count and extend your campaign end date.');
+  await expect(pausedCard).toBeVisible();
+  await pausedCard.locator('..').getByRole('button', { name: 'Resume campaign' }).click();
+  await expect(page.getByText('Your next action')).toBeVisible();
+  expect(await report()).toEqual([]);
+});

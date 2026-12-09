@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Platform, Pressable, Share, useWindowDimensions, View } from 'react-native';
+import { Platform, Pressable, Share, View } from 'react-native';
 import { getCollection } from '@/application/queries';
 import type { AchievementView } from '@/application/achievements';
 import { getCatalog } from '@/content/catalog';
@@ -7,7 +7,7 @@ import { localDateOf } from '@/domain/dates';
 import { formatLocalDate, pick, type StringKey } from '@/i18n';
 import { useApp } from '@/ui/AppProvider';
 import { DIM_OR_BRASS, Emblem } from '@/ui/art';
-import { Button, Card, LoadingBlock, Pill, ProgressBar, Row, Screen, Section, Txt } from '@/ui/components';
+import { Button, Card, LoadingBlock, Pill, ProgressBar, Row, Screen, Section, Txt, useContentWidth } from '@/ui/components';
 import { useQuery } from '@/ui/useQuery';
 import { DIMENSION_COLORS, RADIUS, SPACE } from '@/ui/theme';
 
@@ -16,7 +16,7 @@ import { DIMENSION_COLORS, RADIUS, SPACE } from '@/ui/theme';
 export default function Collection() {
   const { t, locale, palette: p, scheme, deviceTimeZone } = useApp();
   const isoToLocalDate = (iso: string) => localDateOf(Date.parse(iso), deviceTimeZone);
-  const { width } = useWindowDimensions();
+  const width = useContentWidth();
   const { data, loading } = useQuery(getCollection);
   const [selected, setSelected] = useState<AchievementView | null>(null);
   const cols = 3;

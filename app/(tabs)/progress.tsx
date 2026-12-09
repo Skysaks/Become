@@ -1,5 +1,5 @@
 import { router } from 'expo-router';
-import { useWindowDimensions, View } from 'react-native';
+import { View } from 'react-native';
 import { updateProfile } from '@/application/profile';
 import { getProgress } from '@/application/queries';
 import type { AdherenceWindow } from '@/domain/adherence';
@@ -7,7 +7,7 @@ import { DIMENSIONS, type Dimension } from '@/domain/types';
 import { formatLocalDate, type StringKey } from '@/i18n';
 import { useApp } from '@/ui/AppProvider';
 import { BarChart, DimensionGlyph, Ring } from '@/ui/art';
-import { Button, Card, LoadingBlock, ProgressBar, Row, Screen, Section, Stat, Txt, useDimColor } from '@/ui/components';
+import { Button, Card, LoadingBlock, ProgressBar, Row, Screen, Section, Stat, Txt, useDimColor, useContentWidth } from '@/ui/components';
 import { useQuery } from '@/ui/useQuery';
 import { SPACE } from '@/ui/theme';
 
@@ -43,7 +43,7 @@ function AdherenceTile({ w, days }: { w: AdherenceWindow; days: number }) {
 
 export default function Progress() {
   const { t, locale, palette: p, run, reloadSettings } = useApp();
-  const { width } = useWindowDimensions();
+  const width = useContentWidth();
   const { data: v, loading } = useQuery(getProgress);
   if (loading || !v) return <Screen title={t('progress.title')}><LoadingBlock /></Screen>;
   const maxDim = Math.max(1, ...DIMENSIONS.map((d) => v.byDimension[d]));

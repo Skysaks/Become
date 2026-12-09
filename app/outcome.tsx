@@ -1,17 +1,17 @@
 import { useState } from 'react';
-import { Pressable, useWindowDimensions, View } from 'react-native';
+import { Pressable, View } from 'react-native';
 import { createMetric, deleteMetric, deleteObservation, listMetrics, logObservation, type MetricView } from '@/application/outcomes';
 import { parseNumericInput, validateMetricDefinition, type MetricDirection, type OutcomeError } from '@/domain/outcomes';
 import { formatLocalDate, formatNumber, type StringKey } from '@/i18n';
 import { useApp } from '@/ui/AppProvider';
 import { BarChart, Icon } from '@/ui/art';
-import { Button, Card, confirm, ErrorNote, Field, LoadingBlock, Row, Screen, Section, Segmented, ToggleRow, Txt } from '@/ui/components';
+import { Button, Card, confirm, ErrorNote, Field, LoadingBlock, Row, Screen, Section, Segmented, ToggleRow, Txt, useContentWidth } from '@/ui/components';
 import { useQuery } from '@/ui/useQuery';
 import { SPACE } from '@/ui/theme';
 
 function MetricCard({ m, onChanged }: { m: MetricView; onChanged: () => void }) {
   const { t, locale, palette: p, run } = useApp();
-  const { width } = useWindowDimensions();
+  const width = useContentWidth();
   const [value, setValue] = useState('');
   const [err, setErr] = useState<string | null>(null);
   const c = m.comparison;

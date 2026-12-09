@@ -1,6 +1,6 @@
 import { Redirect, router } from 'expo-router';
 import { useEffect } from 'react';
-import { useWindowDimensions, View } from 'react-native';
+import { View } from 'react-native';
 import { resumeCampaign } from '@/application/campaigns';
 import { updatePreferences } from '@/application/profile';
 import { getToday, markAchievementsRevealed, respondToComeback, type TodayView } from '@/application/queries';
@@ -9,7 +9,7 @@ import { getCatalog } from '@/content/catalog';
 import { pick, formatLocalDate, type StringKey } from '@/i18n';
 import { useApp } from '@/ui/AppProvider';
 import { HeroBackdrop, Icon, Ring } from '@/ui/art';
-import { Button, Card, EmptyState, LoadingBlock, Pill, ProgressBar, Row, Screen, Section, Stat, Txt } from '@/ui/components';
+import { Button, Card, EmptyState, LoadingBlock, Pill, ProgressBar, Row, Screen, Section, Stat, Txt, useContentWidth } from '@/ui/components';
 import { useQuery } from '@/ui/useQuery';
 import { PrimaryQuestCard, QuestRow } from '@/features/QuestViews';
 import { RADIUS, SPACE } from '@/ui/theme';
@@ -21,7 +21,7 @@ function greetingKey(): StringKey {
 
 function Hero({ v }: { v: TodayView }) {
   const { t, locale, palette: p } = useApp();
-  const { width } = useWindowDimensions();
+  const width = useContentWidth();
   const template = v.campaign ? getCatalog().campaigns.get(v.campaign.templateId) : null;
   const height = 236;
   const title = v.profile.titlesEnabled && v.profile.title ? t(`title.${v.profile.title}` as StringKey) : null;

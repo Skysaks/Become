@@ -6,12 +6,13 @@ import { importProfile } from '@/application/transfer';
 import { pickImportText } from '@/integrations/files';
 import { APP_VERSION, useApp } from '@/ui/AppProvider';
 import { HeroBackdrop, Icon } from '@/ui/art';
-import { Button, ErrorNote, Row, Txt } from '@/ui/components';
+import { Button, ErrorNote, Row, Txt, useContentWidth } from '@/ui/components';
 import { SPACE } from '@/ui/theme';
 
 export default function Welcome() {
   const { palette: p, t, enterDemo, run, reloadSettings } = useApp();
-  const { width, height } = useWindowDimensions();
+  const width = useContentWidth();
+  const { height } = useWindowDimensions();
   const [err, setErr] = useState<string | null>(null);
 
   const restore = async () => {

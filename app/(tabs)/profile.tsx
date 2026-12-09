@@ -169,6 +169,7 @@ export default function Profile() {
                 const json = await exportProfile(c, APP_VERSION);
                 const r = await shareExport(json);
                 if (r === 'unavailable') setErr('share_unavailable');
+                if (r === 'copied') setNotice(t('profile.exportCopied'));
               });
             }}
           />
@@ -195,6 +196,7 @@ export default function Profile() {
             }}
           />
         </View>
+        {notice ? <Txt variant="small" color={p.success} style={{ marginTop: SPACE.sm }}>{notice}</Txt> : null}
         <ErrorNote code={err} />
       </Section>
 
