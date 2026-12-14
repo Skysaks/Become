@@ -7,7 +7,7 @@
   "private": true,
   "repository": {
     "type": "git",
-    "url": "https://github.com/Skysaks/become.git"
+    "url": "https://github.com/Skysaks/Become.git"
   },
   "main": "expo-router/entry",
   "scripts": {

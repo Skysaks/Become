@@ -1,10 +1,10 @@
 # BECOME — Build who you are
 
-[![CI](https://github.com/Skysaks/become/actions/workflows/ci.yml/badge.svg)](https://github.com/Skysaks/become/actions/workflows/ci.yml)
+[![CI](https://github.com/Skysaks/Become/actions/workflows/ci.yml/badge.svg)](https://github.com/Skysaks/Become/actions/workflows/ci.yml)
 
 > **EN** — A real-life progression game for iPhone: pick a campaign, get one to three daily quests sized to your time, log what you actually did, and watch an append-only XP ledger, momentum, achievements and weekly reviews turn effort into visible proof. Offline-first, no account, French and English. Expo · React Native · TypeScript · SQLite.
 
-**Essayer** : [skysaks.github.io/become](https://skysaks.github.io/become/) · fichier autonome : [`dist/become.html`](dist/become.html) (à télécharger et ouvrir, hors ligne, sans installation) · application iPhone : voir [Lancer l'application](#lancer-lapplication).
+**Essayer** : [skysaks.github.io/Become](https://skysaks.github.io/Become/) · fichier autonome : [`dist/become.html`](dist/become.html) (à télécharger et ouvrir, hors ligne, sans installation) · application iPhone : voir [Lancer l'application](#lancer-lapplication).
 
 <p>
 <img src="docs/captures/aujourdhui.png" alt="Écran Aujourd'hui : prochaine action, élan, série et niveau" width="240">
